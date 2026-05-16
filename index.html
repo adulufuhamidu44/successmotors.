@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name" content="width=device-width, initial-scale=1.0">
+    <title>SUCCESS MOTORS</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #f4c10f;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #f4c10f;
+        }
+
+        .hero {
+            height: 80vh;
+            background: url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c') no-repeat center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+        }
+        .vehicles {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .vehicles h2 {
+            margin-bottom: 30px;
+        }
+
+        .car-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .car-card {
+            background: white;
+            width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .car-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .car-card h3 {
+            padding: 10px;
+        }
+
+        .car-card p {
+            padding: 0 10px 15px;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">SUCCESS MOTORS</div>
+        <nav>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact us.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Drive Your Dream Car Today</h1>
+    </section>
+
+    <section class="vehicles">
+        <h2>Featured Vehicles</h2>
+
+        <div class="car-container">
+            <div class="car-card">
+                <img src="toyota.jpg">
+                <h3>Toyota Land Cruiser</h3>
+                <p>Powerful, reliable, and built for adventure.</p>
+            </div>
+
+            <div class="car-card">
+                <img src="benz.jpg">
+                <h3>Mercedes Benz</h3>
+                <p>Luxury and performance combined.</p>
+            </div>
+
+            <div class="car-card">
+                <img src="rover.jpg">
+                <h3>Range Rover</h3>
+                <p>Elegance meets off-road capability.</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 SUCCESS MOTORS | All Rights Reserved</p>
+    </footer>
+
+</body>
+ <script>
+        const myText = document.querySelector('.logo');
+myText.addEventListener('click', () => {
+    alert('WELCOME TO SUCCESS MOTORS OFFICIAL SITE!');
+});
+    </script>
+</html>

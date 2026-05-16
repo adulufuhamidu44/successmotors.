@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Succes Motors - Details Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+        }
+
+        header {
+            background-color: #1e2a38;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 20px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1e2a38;
+        }
+
+        .details p {
+            margin: 8px 0;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #1e2a38;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Succes Motors</h1>
+    <p>Your Trusted Automotive Partner</p>
+</header>
+
+<div class="container">
+
+    <div class="card details">
+        <h2>Company Information</h2>
+        <p><strong>Date of Establishment:</strong> 2015</p>
+        <p><strong>Founder:</strong> John Doe</p>
+        <p><strong>Headquarters:</strong> Kampala, Uganda</p>
+        <p><strong>Business Type:</strong> Car Dealership & Auto Services</p>
+        <p><strong>Services:</strong> Vehicle Sales, Repairs, Spare Parts, Importation</p>
+        <p><strong>Brands:</strong> Toyota, Nissan, Mercedes-Benz</p>
+        <p><strong>Contact:</strong> +256 700 000000</p>
+        <p><strong>Email:</strong> info@succesmotors.com</p>
+    </div>
+    <div class="card">
+        <h2>About Us</h2>
+        <p>
+            Succes Motors is a leading automotive company offering high-quality vehicles,
+            repair services, and spare parts. Since its establishment, the company has built
+            a reputation for reliability, affordability, and excellent customer service.
+        </p>
+    </div>
+    <div class="card">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Car 1">
+            <img src="https://images.unsplash.com/photo-1493238792000-8113da705763" alt="Car 2">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" alt="Car 3">
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" alt="Car 4">
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Succes Motors. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
